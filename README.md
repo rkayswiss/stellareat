@@ -58,6 +58,12 @@ StellaREAT started with the star of **[The Meridian](https://rkayswiss.github.io
 
 ---
 
+## Experimental build
+
+**[StellaREAT 0.4.0-exp.1](https://github.com/rkayswiss/stellareat/releases/tag/v0.4.0-exp.1)** is an early preview with neutron stars, pulsars and magnetars, a glare for all stars, and an experimental generator with finer plasma and eruptions you can place by hand. The look of these new parts can still change, so keep using the Beta for scenes that have to stay the same. Install it from disk, it does not update itself. [Test results](https://rkayswiss.github.io/stellareat/#experimental-tests)
+
+---
+
 ## Requirements & Compatibility
 
 ### Tested with
